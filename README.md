@@ -37,3 +37,5 @@ See [A Reproducible Documentation Quality Audit](samples/reproducible-documentat
 ## Contact
 
 For a small fixed-scope task, email [220nightmore@gmail.com](mailto:220nightmore@gmail.com) with a public link or non-sensitive sample, desired output, deadline, and budget.
+
+You can also [open a service request](https://github.com/220nightmore-spec/small-docs-and-technical-writing/issues/new?template=request-docs-work.md) with the same details.
