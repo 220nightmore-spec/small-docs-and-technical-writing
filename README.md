@@ -28,7 +28,7 @@ Larger work is quoted only after the source, expected result, and acceptance cri
 
 Before work begins, the buyer and I agree in writing on the source link, exact deliverable, acceptance criteria, price, and deadline. Delivery can be a GitHub pull request, patch, Markdown file, or short audit report.
 
-Direct USDT payment is available on Ethereum ERC20 or BSC/BEP20 after the network and deliverable are agreed. I do not use payment links, escrow contracts, wallet-connect flows, or signature requests.
+PayPal or direct USDT payment is available after the deliverable and price are agreed in writing. USDT is supported only on Ethereum ERC20 or BSC/BEP20. Payment details are shared privately after scope confirmation; I do not use payment links, escrow contracts, wallet-connect flows, signature requests, deposits, or account access.
 
 ## Sample
 

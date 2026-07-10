@@ -22,9 +22,9 @@ List the observable conditions that make the work complete.
 
 State the deadline and fixed budget in USD.
 
-## Payment Network
+## Payment Method
 
-Direct USDT payment is supported only on Ethereum ERC20 or BSC/BEP20 after the scope is agreed in writing. Do not request payment links, wallet connections, signatures, deposits, or escrow-contract interactions.
+Choose PayPal or direct USDT after the scope and price are agreed in writing. USDT is supported only on Ethereum ERC20 or BSC/BEP20. Payment details are shared privately after scope confirmation. Do not request payment links, wallet connections, signatures, deposits, account access, or escrow-contract interactions.
 
 ## Safety Confirmation
 
