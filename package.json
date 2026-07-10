@@ -1,0 +1,9 @@
+{
+  "name": "small-docs-and-technical-writing",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "node --check scripts/audit-docs.mjs && node --check test/audit-docs.test.mjs",
+    "test": "node --test"
+  }
+}

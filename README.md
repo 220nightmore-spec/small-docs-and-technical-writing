@@ -39,3 +39,13 @@ See [A Reproducible Documentation Quality Audit](samples/reproducible-documentat
 For a small fixed-scope task, email [220nightmore@gmail.com](mailto:220nightmore@gmail.com) with a public link or non-sensitive sample, desired output, deadline, and budget.
 
 You can also [open a service request](https://github.com/220nightmore-spec/small-docs-and-technical-writing/issues/new?template=request-docs-work.md) with the same details.
+
+## Reproducible Audit Tool
+
+The repository includes a zero-dependency Markdown audit tool for public documentation work. It reports broken relative links, duplicate heading anchors, and code fences without a language identifier:
+
+```sh
+node scripts/audit-docs.mjs path/to/docs
+```
+
+Use `--json` when a structured handoff is more useful than console output.
