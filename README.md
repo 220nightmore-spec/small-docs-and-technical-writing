@@ -13,6 +13,17 @@ I help software projects turn rough documentation into material that a new contr
 
 Work is limited to public repositories or non-sensitive sample material. I do not request account access, passwords, one-time codes, payment account access, private customer data, wallet signatures, deposits, or purchases.
 
+## Small Fixed-Price Packages
+
+| Package | Price | Acceptance criteria |
+| --- | --- | --- |
+| README link and Markdown cleanup | $10 | Up to ten verified link or formatting fixes in one public document |
+| Quickstart reproducibility audit | $15 | One guide checked end-to-end, with up to five reproducible findings |
+| API example correction | $20 | Up to three corrected examples with expected inputs and outputs |
+| Short technical tutorial | $30 | One 700-1,000 word Markdown tutorial with source links and a review-ready outline |
+
+Larger work is quoted only after the source, expected result, and acceptance criteria are clear. A buyer can start with one small package before commissioning a broader documentation pass.
+
 ## Delivery and Payment
 
 Before work begins, the buyer and I agree in writing on the source link, exact deliverable, acceptance criteria, price, and deadline. Delivery can be a GitHub pull request, patch, Markdown file, or short audit report.
