@@ -90,4 +90,3 @@ Finish with a short acceptance record:
 - Reviewer and review date.
 
 This record makes later corrections faster and prevents a polished draft from being mistaken for a verified deliverable. AI assistance can shorten production time, but evidence remains the standard for publication.
-

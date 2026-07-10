@@ -91,4 +91,3 @@ Provide the final file, a preview link when useful, and a short note listing the
 Do not send editable project files unless they were part of the written scope. If they are included, package the fonts, linked assets, and version information needed to reopen the project.
 
 The handoff is complete when the client can identify the approved file, verify it against the agreed criteria, and understand what is included in the delivery.
-
