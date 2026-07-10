@@ -30,9 +30,11 @@ Before work begins, the buyer and I agree in writing on the source link, exact d
 
 PayPal or direct USDT payment is available after the deliverable and price are agreed in writing. USDT is supported only on Ethereum ERC20 or BSC/BEP20. Payment details are shared privately after scope confirmation; I do not use payment links, escrow contracts, wallet-connect flows, signature requests, deposits, or account access.
 
-## Sample
+## Samples
 
-See [A Reproducible Documentation Quality Audit](samples/reproducible-documentation-quality-audit.md) for an example of the audit format and level of evidence.
+- [A Reproducible Documentation Quality Audit](samples/reproducible-documentation-quality-audit.md)
+- [A Verification Checklist for AI-Assisted Content](samples/ai-assisted-content-verification-checklist.md)
+- [A Short-Form Video Delivery Checklist](samples/short-form-video-delivery-checklist.md)
 
 ## Contact
 
